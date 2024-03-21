@@ -9,6 +9,7 @@ Welcome to the test_arborator wiki!
 
 # Points de grammaires pour le mandarin
 
+## Chengyu
 [[Annotation de Chengyu|Annotation de Chengyu(s)]]
 
 ## Construction : verbe1 + nom + verbe2
@@ -16,3 +17,5 @@ Welcome to the test_arborator wiki!
 [[Cas de compound:svc|Cas de compound:svc]]
 
 [[Cas de comp:cleft|Cas de comp:cleft]]
+
+## [[才|才]]
