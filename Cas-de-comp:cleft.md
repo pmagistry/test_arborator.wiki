@@ -4,15 +4,15 @@ Exemples :
 
 - 有人送
 
-# sent_id = 2407
-# structure = Subj. + Verb + 给 + Recipient + Obj.
-# text = 昨天有人送给我一束花。
-# level = B1
-# structure_verbose = Verbs followed by "gei"
-# url = https://resources.allsetlearning.com/chinese/grammar/ASGMMHTQ
-# text_en = Yesterday someone gave me a bouquet of flowers.
-# translit = Zuótiān  yǒu rén sòng gěi wǒ yī shù huā.
-# text_orig = 昨天 有 人 送 给 我 一 束 花 。
+sent_id = 2407
+structure = Subj. + Verb + 给 + Recipient + Obj.
+text = 昨天有人送给我一束花。
+level = B1
+structure_verbose = Verbs followed by "gei"
+url = https://resources.allsetlearning.com/chinese/grammar/ASGMMHTQ
+text_en = Yesterday someone gave me a bouquet of flowers.
+translit = Zuótiān  yǒu rén sòng gěi wǒ yī shù huā.
+text_orig = 昨天 有 人 送 给 我 一 束 花 。
 1	昨	昨	NOUN	_	_	3	comp:obl@temp	_	SpaceAfter=No|Tone=2|Translit=zuó
 2	天	天	NOUN	_	_	1	/m	_	Gloss=day|SpaceAfter=No|Tone=1|Translit=tiān
 3	有	有	VERB	_	_	0	root	_	SpaceAfter=No|Tone=3|Translit=yǒu
