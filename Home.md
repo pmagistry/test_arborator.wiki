@@ -15,4 +15,4 @@ Welcome to the test_arborator wiki!
 
 [[Cas de compound:svc|Cas de compound:svc]]
 
-[[Cas de comp:obj|Cas de comp:obj]]
+[[Cas de comp:cleft|Cas de comp:cleft]]
