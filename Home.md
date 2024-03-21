@@ -19,3 +19,5 @@ Welcome to the test_arborator wiki!
 [[Cas de comp:cleft|Cas de comp:cleft]]
 
 ## [[才|才]]
+
+## [[Liste des auxiliaires|Auxiliaires-du-mandarin]]
