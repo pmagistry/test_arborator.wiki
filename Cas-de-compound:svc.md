@@ -2,7 +2,7 @@ Exemples :
 
 ”幫 別 人 照 顧“
 
-https://github.com/pmagistry/test_arborator/blob/decbfd5b264cddd258e88964ffb2bb9bf7fa3800/charbased.conllu#L126
+![他_幫_別_人_照_顧_小_孩_。 lzj44010](https://github.com/pmagistry/test_arborator/assets/145543123/86e8d63b-5445-49f4-84f4-5670c9ed9375)
 
 “用 牙 籤 剔”
 
