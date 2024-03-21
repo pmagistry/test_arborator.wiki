@@ -10,3 +10,5 @@ https://github.com/pmagistry/test_arborator/blob/decbfd5b264cddd258e88964ffb2bb9
 
 
 Essayez d'ajouter l'aspect ou l'auxiliaire aux deux verbes, si sémantiquement et grammaticalement aucun problème ne se pose, les deux verbes sont en relation de compound:svc.
+
+Le nom est complément d'objet du premier verbe.
