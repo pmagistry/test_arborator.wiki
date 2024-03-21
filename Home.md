@@ -11,6 +11,8 @@ Welcome to the test_arborator wiki!
 
 [[Annotation de Chengyu|Annotation de Chengyu(s)]]
 
-[[Construction : verbe + nom + verbe, cas de compound:svc|Cas de compound:svc]]
+## Construction : verbe + nom + verbe
 
-[[Construction : verbe + nom + verbe, cas de comp:obj|Cas de comp:obj]]
+[[Cas de compound:svc|Cas de compound:svc]]
+
+[[Cas de comp:obj|Cas de comp:obj]]
