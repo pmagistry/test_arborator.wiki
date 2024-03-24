@@ -16,7 +16,6 @@ Welcome to the test_arborator wiki!
 
 [[Cas de compound:svc|Cas de compound:svc]]
 
-# Points de grammaires pour le teochew
 [[Cas de comp:cleft|Cas de comp:cleft]]
 
 [[Cas similaire de comp:cleft, 有的+nom|有的\+nom]]
@@ -24,3 +23,5 @@ Welcome to the test_arborator wiki!
 ## [[才|才]]
 
 ## [[Liste des auxiliaires|Auxiliaires-du-mandarin]]
+
+# Points de grammaires pour le teochew
