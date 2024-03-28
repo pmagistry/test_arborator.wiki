@@ -24,6 +24,8 @@ Welcome to the test_arborator wiki!
 
 ## [[就|就]]
 
+## [[给|给]]
+
 ## [[Liste des auxiliaires|Auxiliaires-du-mandarin]]
 
 # Points de grammaires pour le teochew
