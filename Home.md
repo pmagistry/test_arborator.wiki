@@ -20,6 +20,8 @@ Welcome to the test_arborator wiki!
 
 [[Cas similaire de comp:cleft, 有的+nom|有的\+nom]]
 
+[Cas de comp:pred](https://github.com/pmagistry/test_arborator/wiki/Cas-de-comp:pred)
+
 ## [[才|才]]
 
 ## [[就|就]]
