@@ -1,6 +1,6 @@
 Welcome to the test_arborator wiki!
 
-[[test|lien_page]]
+[[Links|lien_page]]
 
 
 # Points de grammaires pour le taïwanais
