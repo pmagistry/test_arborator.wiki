@@ -30,4 +30,6 @@ Welcome to the test_arborator wiki!
 
 ## [[Liste des auxiliaires|Auxiliaires-du-mandarin]]
 
+## [[Depred 1| Depred 1]]
+
 # Points de grammaires pour le teochew
