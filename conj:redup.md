@@ -9,8 +9,10 @@ conjonction de réduplication. Cette relation se trouve entre les unités redond
 
 **Exemples** : 
 
-https://universal.grew.fr/?custom=662a761ca00a0
+Corpus : mSUD_Chinese-Beginner@latest
 
-https://universal.grew.fr/?custom=662a762e339b4
+sent_id = "2907" : https://universal.grew.fr/?custom=662a761ca00a0
 
-https://universal.grew.fr/?custom=662a76409a674
+sent_id = "1166" : https://universal.grew.fr/?custom=662a762e339b4
+
+sent_id = "1169" : https://universal.grew.fr/?custom=662a76409a674
