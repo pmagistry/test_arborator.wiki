@@ -7,11 +7,15 @@ Dans une annotation de plusieurs phrases, comme nous ne pouvons avoir qu'un seul
 
 **Exemples** : 
 
-https://universal.grew.fr/?custom=662a71f3a4d6e
+Corpus : mSUD_Chinese-Beginner@latest
+
+sent_id = "200" : https://universal.grew.fr/?custom=662a71f3a4d6e
 
 
 **Ici la notion de la phrase est considérée comme des unités syntaxiquement complètes, qui n'est pas restreinte à la segmentation par ponctuations. Regardons l'exemple suivant, même si les deux énoncés sont découpés par le virgule, ils sont toujours considérés comme deux phrases :**
 
-https://universal.grew.fr/?custom=662a72441af4e
+Corpus : mSUD_Chinese-Beginner@latest
+
+sent_id = "995" : https://universal.grew.fr/?custom=662a72441af4e
 
 
