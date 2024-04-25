@@ -3,7 +3,7 @@ conjonction de réduplication. Cette relation se trouve entre les unités redond
 
 **Utilisation** : forme1-[conj:redup]->forme2
 
-- forme1 : le premier mot
+- forme1 : le premier mot dans le sens de la lecture
 
 - forme2 : le deuxième mot ayant la même forme que le premier mot
 
