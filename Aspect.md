@@ -10,7 +10,7 @@ Concernant le cas de 了, il est parfois difficile de distinguer les cas où il 
 
 ![](https://github.com/pmagistry/test_arborator/blob/Weiqi/assets/aspect_4.png)
 
-Il existe des différences entre ces cas. Si 了 marque l'aspect, il suit toujours immédiatement le verbe qu'il modifie. S'il marque le discours, il est toujours à la fin de la phrase, du fait qu'il ressemble à un "modifieur" de l'ensemble de la phrase. Par exemple : 
+Il existe des différences entre ces cas. Si 了 marque l'aspect, il suit immédiatement le verbe qu'il modifie. S'il marque le discours, il est à la fin de la phrase, du fait qu'il ressemble à un "modifieur" de l'ensemble de la phrase. Par exemple : 
 
 - aspect : 我吃了饭。 吃-[aspect]->了
 - discourse : 我吃饭了。 吃-[discourse]->了
