@@ -1,4 +1,4 @@
-## [[Annotation de Chengyu|Annotation de Chengyu(s)]]
+## [[Annotation de Chengyu(s)]]
 
 ## [[Construction : verbe1 + nom + verbe2|Construction : verbe1 + nom + verbe2]]
 
