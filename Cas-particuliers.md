@@ -1,4 +1,3 @@
-## Chengyu
 [[Annotation de Chengyu|Annotation de Chengyu(s)]]
 
 ## Construction : verbe1 + nom + verbe2
