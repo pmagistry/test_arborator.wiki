@@ -6,7 +6,7 @@ La relation "aspect" est utilisée pour marquer les mots qui modifient l'aspect 
 
 Concernant le cas de 了, il est parfois difficile de distinguer les cas où il marque l'aspect accompli, de d'autres cas où il marque le "discourse". Voici un cas où il marque le discours : 
 
-![](https://github.com/pmagistry/test_arborator/blob/Weiqi/assets/aspect_3.png)
+![](https://github.com/pmagistry/test_arborator/blob/Weiqi/assets/aspect_4.png)
 
 Il existe des différences entre ces cas. Si 了 marque l'aspect, il suit toujours immédiatement le verbe qu'il modifie. S'il marque le discours, il est toujours à la fin de la phrase, du fait qu'il ressemble à un "modifieur" de l'ensemble de la phrase. Par exemple : 
 
