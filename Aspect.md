@@ -4,7 +4,7 @@ La relation "aspect" est utilisée pour marquer les mots qui modifient l'aspect 
 
 ![](https://github.com/pmagistry/test_arborator/blob/Weiqi/assets/aspect_2.png)
 
-#Différence avec discourse
+### Différence avec la relation discourse
 
 Concernant le cas de 了, il est parfois difficile de distinguer les cas où il marque l'aspect accompli, de d'autres cas où il marque le "discourse". Voici un cas où il marque le discours : 
 
