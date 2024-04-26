@@ -1,4 +1,4 @@
-On annote "\m" au sein d'un chengyu. La tête d'un chengyu est le prédicat (souvent le verbe par exemple).
+On annote `/m` la relation entre les différents éléments au sein d'un chengyu. La tête d'un chengyu est le prédicat (souvent le verbe par exemple).
 
 Exemple :
 
