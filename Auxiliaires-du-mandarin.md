@@ -4,7 +4,7 @@
 - 是
 - 别
 - 莫
-- 在
+- 在 (présent progressif)
 - 为 (wéi)
 - 可以
 - 应该
