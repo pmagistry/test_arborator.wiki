@@ -1,5 +1,0 @@
-**Définition** : 
-
-**Utilisation** : 
-
-**Exemples** : 
