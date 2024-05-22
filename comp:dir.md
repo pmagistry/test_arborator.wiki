@@ -12,6 +12,6 @@ C'est d'ailleurs surtout ces deux mots là qui sont expriment le deixis. 來 est
 
 Ce cas concerne notamment 上 et 下. Ces noms peuvent (très très souvent) être utilisés avec 來 et 去, comme dans le cas suivant:
 
-![](https://github.com/pmagistry/test_arborator/blob/Weiqi/assets/comp_dir_1.png)
+![](https://github.com/pmagistry/test_arborator/blob/Weiqi/assets/comp_dir_2.png)
 
 Cela montre également que c'est notamment 來 et 去 qui sont déictiques. On avoir VERBE + 上來/上去 ou VERBE + 下來/下去.
