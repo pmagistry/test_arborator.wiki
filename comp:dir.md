@@ -4,4 +4,4 @@
 
 Ce cas, de loin le plus fréquent, concerne notamment 來 et 去:
 
-[](https://github.com/pmagistry/test_arborator/blob/Weiqi/assets/comp_dir_1.png)
+![](https://github.com/pmagistry/test_arborator/blob/Weiqi/assets/comp_dir_1.png)
